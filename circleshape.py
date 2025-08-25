@@ -15,7 +15,7 @@ class CircleShape(pygame.sprite.Sprite):
 
     def draw(self, screen):
         # sub-classes must override
-        pass
+        self.draw = pygame.draw.circle(screen,((255,255,255)),self.CircleShape(),2)
 
     def update(self, dt):
         # sub-classes must override
